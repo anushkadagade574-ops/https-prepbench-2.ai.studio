@@ -1,0 +1,6 @@
+{
+  "name": "PrepBench",
+  "description": "Technical interview question generator and practice studio powered by Gemini AI, with Google Gmail SMTP export support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
